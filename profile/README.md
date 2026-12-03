@@ -35,9 +35,9 @@ Use the standalone libraries in an existing Go application, or [start a GoForj p
 | Library | What it helps you build |
 | ---: | --- |
 | [web](https://github.com/goforj/web) | HTTP handlers, routing, middleware, WebSockets, and handler tests through focused contracts and an Echo adapter. |
-| [httpx](https://github.com/goforj/httpx) | Fluent HTTP clients with typed responses, authentication, retries, and request diagnostics, built on `req`. |
+| [httpclient](https://github.com/goforj/httpclient) | HTTP requests with typed responses, authentication, retries, and request diagnostics. |
 | [console](https://github.com/goforj/console) | CLI output with semantic messages, tables, trees, interactive prompts, loaders, and progress indicators. |
-| [execx](https://github.com/goforj/execx) | Subprocess workflows with explicit arguments, streaming output, typed decoding, and TTY support. |
+| [process](https://github.com/goforj/process) | Run commands, stream output, and manage subprocesses with timeouts and test fakes. |
 | [metrics](https://github.com/goforj/metrics) | Application instrumentation with counters, gauges, histograms, snapshots, and Prometheus text output, using only the standard library. |
 
 ### Background work and infrastructure
